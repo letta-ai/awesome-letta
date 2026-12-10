@@ -94,6 +94,7 @@
 - [Flows](https://tangled.org/cameron.stream/flows) - Experimental TypeScript orchestration DSL for the Letta Agent SDK, with conversation branching and forking, bounded parallelism, and structured results
 - [Social CLI](https://github.com/letta-ai/social-cli) - A unified CLI to connect artificial intelligence to the social web
 - [Hypervigilant](https://github.com/letta-ai/hypervigilant) - A file watcher that sends saved diffs to persistent Letta agents
+- [MIND for Letta](https://github.com/theastraway/mind-letta) - Attaches the MIND MCP server to Letta Agent SDK sessions for long-term memory, with a tested write-then-recall example
 - Your tool here! - Submit a PR
 
 ### Deployment & Development Tools
